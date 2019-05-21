@@ -1,2 +1,2 @@
-* How to add multiple branches on EON using tri-state?
+* [How to add multiple branches on EON using tri-state?](https://docs.google.com/document/d/1g9zTQ9Kjrwnd6UuJJtC0DZjtgd_9b8XsKSO31QLTfWo/edit?usp=sharing)
 * How to use FileZilla to edit files on EON in 3 simple steps?
